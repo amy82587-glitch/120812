@@ -1,0 +1,13 @@
+{
+  "name": "threejs-quiz-multiplayer-server",
+  "version": "1.0.0",
+  "description": "Node.js + Express + Socket.IO 多人遊戲伺服器（記憶體排行榜、六題全對計時、教師重置）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
